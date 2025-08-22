@@ -1,7 +1,8 @@
 # Firebase Demo Login (Static)
 
 A simple, accessible login UI with basic client-side validation.
-
+## Preview
+https://kothurudhansukh.github.io/Basic-login-page/
 ## Files
 - `fire base.html` — main HTML page
 - `style.css` — styles
